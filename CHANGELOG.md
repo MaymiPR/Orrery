@@ -9,6 +9,8 @@ each only when it has content, with bullets `- **Topic:** what, with the before 
 
 ### Improved
 
+- **JUCE 9.0.7:** built on JUCE's latest security release, which hardens the reading of malformed GIF and SVG
+  images and FLAC, MP3, Vorbis, Opus and CAF files, and checks the data hosts pass to a plug-in.
 - **CLAP:** the CLAP plug-ins are built with a newer clap-juce-extensions (commit 6da5b6dc5b3c, CLAP 1.2.10); hosts
   see each plug-in's bypass parameter as CLAP's bypass.
 - **Saving over a preset:** the save dialog asks first: when the typed name is already a preset, the save button
