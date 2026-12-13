@@ -2,7 +2,7 @@
 # Python 3.12 or newer: numpy 2.5 and scipy 1.18 require it. The floors are the tested versions.
 #   pip install -r requirements.txt            (measurements, fits, null tests)
 #   pip install -r requirements-train.txt      (adds torch for the learned blocks)
-numpy>=2.5.4
+numpy>=2.5.5
 scipy>=1.18.1
 pillow>=13.0.0
 matplotlib>=3.11.2
