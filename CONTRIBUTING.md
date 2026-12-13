@@ -92,11 +92,11 @@ unsigned and the notes say so.
 | `shared/` | the static library `OrreryShared`: the UI library (theme, controls, metal knob, the host-keys hand-back `HostFocus`), the I/O level meter, the plug-ins' FFT and the deterministic math (`dsp/Fft.h`, `dsp/Math.h`), the stepped parameter a VST3 host is told the steps of (`dsp/HostSteps.h`), the Instrument Sans font |
 | `tools/` | hosts for the reference plug-ins: offline renders (RefRender), editor films and screenshots (RefCapture), parameter lists (ParamDump), the keyboard-focus check (FocusCheck); the host test (`HostTest.cpp`) and the editor snapshot tool (`Snapshot.cpp`), built per plug-in |
 | `tests/regress/` | the render regression's cases and golden renders |
-| `scripts/` | `bump_version.py`, `release_notes.py`, `render_regress.py`, `make_site.py`, `check_repo.py`, `check.ps1`, `check.sh`, `make_screenshots.py` (`docs/screenshots/` from each plug-in's snapshot tool), `build_native.py` (the null tests' native helpers); `nulltest/ref_state_lib.py`, the reader of the originals' saved state that the harnesses import |
+| `scripts/` | `bump_version.py`, `release_notes.py`, `render_regress.py`, `check_repo.py`, `check.ps1`, `check.sh`, `make_screenshots.py` (`docs/screenshots/` from each plug-in's snapshot tool), `build_native.py` (the null tests' native helpers); `nulltest/ref_state_lib.py`, the reader of the originals' saved state that the harnesses import |
 | `measurements/` | the published measurement data per plug-in (`measurements/<Id>/`) |
 | `packaging/` | the installers; `plugins.txt` lists the plug-ins they hold |
 | `docs/` | the build guide, `branding/` (banners, icon, social preview, `colours.json`), `screenshots/` |
-| `.github/` | `workflows/` (Lint, CI, Build and release, Release checklist, Landing page), the issue forms, the pull request template, `RELEASE_CHECKLIST.md`, CODEOWNERS |
+| `.github/` | `workflows/` (Lint, CI, Build and release, Release checklist), the issue forms, the pull request template, `RELEASE_CHECKLIST.md`, CODEOWNERS |
 | `local.example.yaml` | the keys of `local.yaml` (git-ignored): the references' VST3 files and names, the interpreters, the tool folders |
 | `requirements.txt`, `requirements-train.txt` | the Python packages of the scripts; the second adds PyTorch for Scorpius's learned blocks |
 
